@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="initial-scale=1, width=device-width">
+  <link rel="stylesheet" href="./landingpage3.css">
+  <link rel="stylesheet" href="../global.css">
+  <!-- Font Awesome for free arrow icon -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <title>AIDE BIÑAN - Landing Page 3</title>
+</head>
+<body>
+  <div class="landing-page-3">
+    <div class="overlay"></div>
+
+    <!-- Background and Logo -->
+    <div class="content">
+      <img src="../images/log3.png" alt="AIDE Biñan Logo" class="logo">
+      <h3 class="title">
+        AI-Based Detection and Enforcement Framework for
+        <span class="highlight">Electric Bicycle</span> Compliance
+      </h3>
+    </div>
+
+    <!-- Arrow Button -->
+    <button class="next-btn" id="nextPage" aria-label="Next">
+      <i class="fa-solid fa-arrow-right"></i>
+    </button>
+  </div>
+
+  <script>
+  document.getElementById("nextPage").addEventListener("click", function() {
+    window.location.href = "../landingpage4/landingpage4.html";
+  });
+  </script>
+
+</body>
+</html>

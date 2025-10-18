@@ -1,0 +1,148 @@
+.def-of-terms {
+  	width: 100%;
+  	height: 1451px;
+  	position: relative;
+  	border-radius: 30px;
+  	background-color: #fefefe;
+  	overflow: hidden;
+  	text-align: center;
+  	font-size: 24px;
+  	color: #fff;
+  	font-family: Karma;
+}
+.def-of-terms-child {
+  	position: absolute;
+  	top: -27px;
+  	left: 227px;
+  	filter: blur(4px);
+  	border-radius: 132px;
+  	background-color: #2e7d32;
+  	width: 185px;
+  	height: 358px;
+}
+.header {
+  	position: absolute;
+  	top: 38px;
+  	left: -77px;
+  	width: 421px;
+  	height: 1524px;
+}
+.header-child {
+  	position: absolute;
+  	top: 766.12px;
+  	left: 0px;
+  	filter: blur(4px);
+  	border-radius: 132px;
+  	background-color: #2e7d32;
+  	width: 185px;
+  	height: 757.9px;
+}
+.profile-wrapper {
+  	position: absolute;
+  	top: 0.61px;
+  	left: 107px;
+  	width: 314px;
+  	height: 1398.4px;
+}
+.profile {
+  	position: absolute;
+  	top: 0px;
+  	left: 0px;
+  	box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  	width: 314px;
+  	height: 1398.4px;
+}
+.profile-child {
+  	position: absolute;
+  	top: 0px;
+  	left: 0px;
+  	border-radius: 10px;
+  	background-color: #f0f0f0;
+  	border: 1px solid #2e7d32;
+  	box-sizing: border-box;
+  	width: 314px;
+  	height: 1398.4px;
+}
+.header-item {
+  	position: absolute;
+  	top: 0px;
+  	left: 107px;
+  	box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  	border-radius: 10px;
+  	background-color: #2e7d32;
+  	width: 314px;
+  	height: 44px;
+}
+.component-icon {
+  	position: absolute;
+  	top: 1px;
+  	left: 5px;
+  	width: 39px;
+  	height: 39px;
+}
+.definition-of-terms {
+  	position: absolute;
+  	top: 44px;
+  	left: 32px;
+  	display: inline-block;
+  	width: 296px;
+  	height: 31px;
+}
+.def-of-terms-item {
+  	position: absolute;
+  	top: 105.85px;
+  	left: -195px;
+  	box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  	border-radius: 10px;
+  	background-color: #2e7d32;
+  	width: 314px;
+  	height: 53px;
+  	transform:  rotate(-30.4deg);
+  	transform-origin: 0 0;
+}
+.section-3-definition-container {
+  	position: absolute;
+  	top: 95px;
+  	left: 38px;
+  	font-size: 16px;
+  	color: #000;
+  	text-align: left;
+  	display: inline-block;
+  	width: 294px;
+  	height: 1370px;
+  	font-family: 'Crimson Text';
+}
+.section-3-definition-of-terms {
+  	margin: 0;
+}
+.electric-vehicle {
+  	font-family: 'Crimson Text';
+}
+.ggarrow-right-o-icon {
+  	position: absolute;
+  	top: 8px;
+  	left: 320px;
+  	width: 31px;
+  	height: 31px;
+  	cursor: pointer;
+}
+.ggarrow-left-o {
+  	position: absolute;
+  	top: 4px;
+  	left: 49px;
+  	width: 26px;
+  	height: 26px;
+}
+.group-icon {
+  	position: absolute;
+  	height: 1.78%;
+  	width: 8.89%;
+  	top: 0.48%;
+  	right: 87.78%;
+  	bottom: 97.74%;
+  	left: 3.33%;
+  	max-width: 100%;
+  	overflow: hidden;
+  	max-height: 100%;
+}
+

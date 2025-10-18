@@ -1,0 +1,81 @@
+.landing-page-2 {
+  width: 100%;
+  height: 800px;
+  position: relative;
+  text-align: center;
+  font-family: 'Freeman', sans-serif;
+  color: #113e21;
+  background: url("../images/bg2.jpg") no-repeat center center/cover;
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+/* overlay for soft fade effect */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(255, 255, 255, 0.25); /* slightly less transparent */
+  z-index: 0;
+}
+
+/* logo rectangular, centered */
+.logo-container {
+  position: relative;
+  z-index: 1;
+  margin-top: 120px;
+}
+
+.logo {
+  width: 280px;         /* bigger to make text visible */
+  height: auto;         /* maintain original proportion */
+  object-fit: contain;  /* fit entire logo nicely */
+  border: none;         /* no border */
+  border-radius: 0;     /* no rounded corners */
+  box-shadow: none;     /* clean look */
+}
+
+/* text section */
+.text-container {
+  position: relative;
+  z-index: 1;
+  margin: 40px 20px;
+}
+
+.title {
+  font-size: 24px;
+  line-height: 1.4;
+  color: #113e21;
+}
+
+.highlight {
+  color: #ee4700;
+  font-weight: bold;
+}
+
+/* button styling */
+.rectangle-parent {
+  position: relative;
+  z-index: 1;
+  margin: 40px auto;
+  width: 180px;
+  height: 45px;
+  cursor: pointer;
+}
+
+.rectangle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-radius: 50px;
+  background-color: #2e7d32;
+  width: 100%;
+  height: 100%;
+}
+
+.get-started {
+  position: relative;
+  top: 8px;
+  color: #fff;
+  font-size: 20px;
+  font-weight: bold;
+}

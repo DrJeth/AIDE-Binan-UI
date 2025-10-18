@@ -1,0 +1,410 @@
+Container(
+    width: 360,
+    height: 800,
+    clipBehavior: Clip.antiAlias,
+    decoration: ShapeDecoration(
+        color: const Color(0xFF2E7D32),
+        shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(30),
+        ),
+    ),
+    child: Stack(
+        children: [
+            Positioned(
+                left: -9,
+                top: -82,
+                child: Container(
+                    width: 376,
+                    height: 376,
+                    decoration: BoxDecoration(
+                        image: DecorationImage(
+                            image: NetworkImage("https://placehold.co/376x376"),
+                            fit: BoxFit.cover,
+                        ),
+                    ),
+                ),
+            ),
+            Positioned(
+                left: 26,
+                top: 48,
+                child: SizedBox(
+                    width: 453,
+                    height: 72,
+                    child: Text.rich(
+                        TextSpan(
+                            children: [
+                                TextSpan(
+                                    text: 'WELCOME',
+                                    style: TextStyle(
+                                        color: Colors.white,
+                                        fontSize: 35,
+                                        fontFamily: 'Karma',
+                                        fontWeight: FontWeight.w700,
+                                    ),
+                                ),
+                                TextSpan(
+                                    text: ' to',
+                                    style: TextStyle(
+                                        color: Colors.white,
+                                        fontSize: 24,
+                                        fontFamily: 'Karma',
+                                        fontWeight: FontWeight.w700,
+                                    ),
+                                ),
+                            ],
+                        ),
+                    ),
+                ),
+            ),
+            Positioned(
+                left: 30,
+                top: 86,
+                child: SizedBox(
+                    width: 448,
+                    height: 82,
+                    child: Text.rich(
+                        TextSpan(
+                            children: [
+                                TextSpan(
+                                    text: 'A',
+                                    style: TextStyle(
+                                        color: Colors.white,
+                                        fontSize: 20,
+                                        fontFamily: 'Karma',
+                                        fontWeight: FontWeight.w700,
+                                    ),
+                                ),
+                                TextSpan(
+                                    text: '.',
+                                    style: TextStyle(
+                                        color: const Color(0xFFFFF8F5),
+                                        fontSize: 20,
+                                        fontFamily: 'Karma',
+                                        fontWeight: FontWeight.w700,
+                                    ),
+                                ),
+                                TextSpan(
+                                    text: 'I',
+                                    style: TextStyle(
+                                        color: Colors.white,
+                                        fontSize: 20,
+                                        fontFamily: 'Karma',
+                                        fontWeight: FontWeight.w700,
+                                    ),
+                                ),
+                                TextSpan(
+                                    text: '.D.E BINAN',
+                                    style: TextStyle(
+                                        color: const Color(0xFFFFF8F5),
+                                        fontSize: 20,
+                                        fontFamily: 'Karma',
+                                        fontWeight: FontWeight.w700,
+                                    ),
+                                ),
+                            ],
+                        ),
+                    ),
+                ),
+            ),
+            Positioned(
+                left: 0,
+                top: 274,
+                child: Container(
+                    width: 360,
+                    height: 576,
+                    decoration: ShapeDecoration(
+                        color: const Color(0xFFF0F0F0),
+                        shape: RoundedRectangleBorder(
+                            borderRadius: BorderRadius.circular(46),
+                        ),
+                    ),
+                ),
+            ),
+            Positioned(
+                left: 21,
+                top: 152,
+                child: Container(
+                    width: 318,
+                    height: 525,
+                    decoration: ShapeDecoration(
+                        color: const Color(0xFFF0F0F0),
+                        shape: RoundedRectangleBorder(
+                            side: BorderSide(
+                                width: 1,
+                                color: const Color(0xFF333333),
+                            ),
+                            borderRadius: BorderRadius.circular(40),
+                        ),
+                        shadows: [
+                            BoxShadow(
+                                color: Color(0x3F000000),
+                                blurRadius: 4,
+                                offset: Offset(0, 4),
+                                spreadRadius: 0,
+                            )
+                        ],
+                    ),
+                ),
+            ),
+            Positioned(
+                left: 60,
+                top: 591,
+                child: SizedBox(
+                    width: 163.63,
+                    height: 21,
+                    child: Text(
+                        'Remember me',
+                        style: TextStyle(
+                            color: Colors.black,
+                            fontSize: 15,
+                            fontFamily: 'Karma',
+                            fontWeight: FontWeight.w700,
+                        ),
+                    ),
+                ),
+            ),
+            Positioned(
+                left: 81,
+                top: 291,
+                child: SizedBox(
+                    width: 67,
+                    height: 27,
+                    child: Text(
+                        'Admin',
+                        style: TextStyle(
+                            color: const Color(0xFF0E0E0E),
+                            fontSize: 16,
+                            fontFamily: 'Freeman',
+                            fontWeight: FontWeight.w400,
+                        ),
+                    ),
+                ),
+            ),
+            Positioned(
+                left: 253,
+                top: 37,
+                child: Container(
+                    width: 80,
+                    height: 80,
+                    decoration: BoxDecoration(
+                        image: DecorationImage(
+                            image: NetworkImage("https://placehold.co/80x80"),
+                            fit: BoxFit.cover,
+                        ),
+                    ),
+                ),
+            ),
+            Positioned(
+                left: 124,
+                top: 116,
+                child: Container(
+                    width: 112,
+                    height: 99,
+                    decoration: BoxDecoration(
+                        image: DecorationImage(
+                            image: NetworkImage("https://placehold.co/112x99"),
+                            fit: BoxFit.fill,
+                        ),
+                    ),
+                ),
+            ),
+            Positioned(
+                left: 236,
+                top: 294,
+                child: SizedBox(
+                    width: 67,
+                    height: 27,
+                    child: Text(
+                        'Rider',
+                        style: TextStyle(
+                            color: const Color(0xFF2E7D32),
+                            fontSize: 16,
+                            fontFamily: 'Freeman',
+                            fontWeight: FontWeight.w400,
+                        ),
+                    ),
+                ),
+            ),
+            Positioned(
+                left: 51,
+                top: 326,
+                child: Container(
+                    width: 145,
+                    decoration: ShapeDecoration(
+                        shape: RoundedRectangleBorder(
+                            side: BorderSide(
+                                width: 3,
+                                strokeAlign: BorderSide.strokeAlignCenter,
+                                color: const Color(0xFF333333),
+                            ),
+                        ),
+                    ),
+                ),
+            ),
+            Positioned(
+                left: 184,
+                top: 327,
+                child: Container(
+                    transform: Matrix4.identity()..translate(0.0, 0.0)..rotateZ(0.02),
+                    width: 131.03,
+                    decoration: ShapeDecoration(
+                        shape: RoundedRectangleBorder(
+                            side: BorderSide(
+                                width: 3,
+                                strokeAlign: BorderSide.strokeAlignCenter,
+                                color: const Color(0xFF2E7D32),
+                            ),
+                        ),
+                    ),
+                ),
+            ),
+            Positioned(
+                left: 60,
+                top: 407,
+                child: SizedBox(
+                    width: 376,
+                    height: 21,
+                    child: Text(
+                        'Enter your Email\n',
+                        style: TextStyle(
+                            color: const Color(0xFF333333),
+                            fontSize: 15,
+                            fontFamily: 'Karma',
+                            fontWeight: FontWeight.w700,
+                        ),
+                    ),
+                ),
+            ),
+            Positioned(
+                left: 66,
+                top: 523,
+                child: SizedBox(
+                    width: 376,
+                    height: 21,
+                    child: Text(
+                        'Enter your password\n',
+                        style: TextStyle(
+                            color: const Color(0xFF333333),
+                            fontSize: 15,
+                            fontFamily: 'Karma',
+                            fontWeight: FontWeight.w700,
+                        ),
+                    ),
+                ),
+            ),
+            Positioned(
+                left: 211,
+                top: 591,
+                child: SizedBox(
+                    width: 163.63,
+                    height: 21,
+                    child: Text(
+                        'Forgot Password',
+                        style: TextStyle(
+                            color: Colors.black,
+                            fontSize: 15,
+                            fontFamily: 'Karma',
+                            fontWeight: FontWeight.w700,
+                        ),
+                    ),
+                ),
+            ),
+            Positioned(
+                left: 188,
+                top: 594,
+                child: Opacity(
+                    opacity: 0.60,
+                    child: Container(
+                        width: 16,
+                        height: 16,
+                        decoration: ShapeDecoration(
+                            color: const Color(0xFF9F9AB4),
+                            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(2)),
+                        ),
+                    ),
+                ),
+            ),
+            Positioned(
+                left: 154,
+                top: 712,
+                child: SizedBox(
+                    width: 67,
+                    height: 27,
+                    child: Text(
+                        'Log In',
+                        style: TextStyle(
+                            color: const Color(0xFFF0F0F0),
+                            fontSize: 24,
+                            fontFamily: 'Freeman',
+                            fontWeight: FontWeight.w400,
+                        ),
+                    ),
+                ),
+            ),
+            Positioned(
+                left: 85,
+                top: 770,
+                child: SizedBox(
+                    width: 223,
+                    height: 21,
+                    child: Text.rich(
+                        TextSpan(
+                            children: [
+                                TextSpan(
+                                    text: 'Don’t have an account? ',
+                                    style: TextStyle(
+                                        color: Colors.black,
+                                        fontSize: 12,
+                                        fontFamily: 'Karma',
+                                        fontWeight: FontWeight.w700,
+                                    ),
+                                ),
+                                TextSpan(
+                                    text: 'Sign Up',
+                                    style: TextStyle(
+                                        color: const Color(0xFF113E21),
+                                        fontSize: 12,
+                                        fontFamily: 'Karma',
+                                        fontWeight: FontWeight.w700,
+                                    ),
+                                ),
+                            ],
+                        ),
+                    ),
+                ),
+            ),
+            Positioned(
+                left: 51,
+                top: 362,
+                child: SizedBox(
+                    width: 67,
+                    height: 27,
+                    child: Text(
+                        'Email',
+                        style: TextStyle(
+                            color: Colors.black,
+                            fontSize: 16,
+                            fontFamily: 'Karma',
+                            fontWeight: FontWeight.w700,
+                        ),
+                    ),
+                ),
+            ),
+            Positioned(
+                left: 35,
+                top: 594,
+                child: Opacity(
+                    opacity: 0.60,
+                    child: Container(
+                        width: 16,
+                        height: 16,
+                        decoration: ShapeDecoration(
+                            color: const Color(0xFF9F9AB4),
+                            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(2)),
+                        ),
+                    ),
+                ),
+            ),
+        ],
+    ),
+)
